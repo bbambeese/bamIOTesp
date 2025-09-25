@@ -1,7 +1,7 @@
 #include <Arduino.h> //asdasdini
 #include <WiFi.h>
 #include <HTTPClient.h>//22222
-#include <WiFiManager.h>
+#include <WiFiManager.h>//88333
 #include <ArduinoJson.h>
 #include <Update.h>
 
@@ -13,7 +13,6 @@ const char* jsonURL = "http://10.165.55.131/version.json"; // URL JSON OTA
 const char *channelToken = "2xjbX2yN3PIPfUzJ003p27bNLvIKeXvyt3wLPZIPZ2kpznaBitHtjPq3fBXuMeEQMJlyu9EGHJfO29HUQp4l/AJpWkWNVoIbdaWW5rbMhF6iWr6xpYzImCHTdysZeUKHGh5i0sR5ybecuUtwXN1WRgdB04t89/1O/w1cDnyilFU=";
 const char *userId = "C9769198a61b1516d32a051009727c78b";
 
-// ===== Task Handles =====
 TaskHandle_t TaskA1Handle;
 TaskHandle_t TaskA2Handle;
 volatile int a2Count = 0;
